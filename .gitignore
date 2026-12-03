@@ -1,0 +1,15 @@
+
+# Java
+*.class
+target/
+
+# Secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
